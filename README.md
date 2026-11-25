@@ -118,6 +118,12 @@ The API is served at `http://localhost:3000/api` (uploaded files at `/uploads/<f
 
 > Never commit your `.env`. It is already listed in `.gitignore`.
 
+## 📸 Screenshots
+
+Full local run — register → email OTP → verify → login → anonymous message → inbox (MongoDB and Redis in memory):
+
+![Full API flow](assets/screenshots/api-flow.png)
+
 ## API reference
 
 Base URL: `http://localhost:3000/api`
@@ -181,7 +187,7 @@ curl -b cookies.txt http://localhost:3000/api/message/all-messages
 
 A ready-to-run collection is also available in [`requests.http`](requests.http) (VS Code REST Client).
 
-## Roadmap
+## Roadmap (edit freely)
 
 - Automated tests (Jest + Supertest) and a CI workflow
 - Docker Compose setup for the API, MongoDB and Redis
